@@ -9,11 +9,11 @@ Legalize helps a caseworker see what is missing, what needs review and what to d
 
 **Interface: Polski / English / Русский · Stage: preproduction validation**
 
-[Русская версия](README.ru.md) · [Verification record](VERIFICATION.md) · [10-minute demo](DEMO_SCRIPT.md)
+[Русская версия](README.ru.md) · [Verification record](VERIFICATION.md) · [10-minute demo](DEMO_SCRIPT.md) · [11-screen gallery](GALLERY.md)
 
-![Payment follow-up in the implemented CRM, using synthetic records](assets/payments.png)
+![Client directory in the English interface, using synthetic records](assets/en/clients.jpg)
 
-*Screenshots show the implemented application with fictional demonstration data.*
+*Real application screens in English, captured with fictional demonstration data. Official Polish document names retain their original wording.*
 
 ## What is implemented
 
@@ -47,16 +47,24 @@ every active stage.
 
 ## Inside the product
 
-### Financial calculations
+### One view of today's work
 
-Service estimates, financial information and an explicit exchange-rate date or
-fallback warning in the reviewed version.
+The workday view brings together missing documents, monthly evidence, overdue tasks,
+financial review and payment follow-up.
 
-![Calculator in the synthetic demonstration environment](assets/calculator.png)
+![English workday overview with synthetic cases](assets/en/workday.jpg)
 
-### A narrow-screen client form
+### Tasks your team can act on
 
-<img src="assets/client-mobile.png" alt="Client creation form at a 375-pixel viewport with fictional data" width="320">
+Priorities, deadlines and client contact details stay next to the action.
+
+![Task center in the English interface](assets/en/tasks.jpg)
+
+### Explore all 11 screens
+
+[Open the full product gallery](GALLERY.md) for clients, case details, documents and
+OCR review status, workday, tasks, payments, the financial calculator, client portal,
+guided intake, roles and the mobile client form.
 
 ## Engineering decisions
 
@@ -110,4 +118,4 @@ licenses and notices.
 Demonstrations use a separate instance with fictional records and captured test
 email. Live client accounts are not a public demo.
 
-[Download the product portfolio (PDF, Russian)](Legalize-product-portfolio.pdf)
+[Download the product portfolio (PDF, English)](Legalize-product-portfolio.pdf)

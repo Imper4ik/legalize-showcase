@@ -1,6 +1,6 @@
 # Verification record
 
-Documentation prepared on **7 November 2026**. The checks below retain their
+Documentation updated on **15 November 2026**. The checks below retain their
 original dates and describe the reviewed working version, not a new production certification.
 
 | Date | Scope | Observed result |
@@ -28,3 +28,7 @@ They are disclosed rather than counted as successes in the Linux run.
 
 The evidence supports technical demonstrations and continued pilot preparation.
 Operational acceptance remains a separate step for a real installation.
+
+## English showcase refresh
+
+On 7 and 15 November 2026, 11 English-interface screenshots were captured and visually reviewed on an isolated SQLite demonstration instance. The mobile form was checked at 390 pixels without horizontal overflow. These are presentation checks; the full Linux/PostgreSQL suite above was not rerun for this gallery update.
