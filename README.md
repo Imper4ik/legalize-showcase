@@ -22,11 +22,12 @@ Legalize helps a caseworker see what is missing, what needs review and what to d
 | Clients and cases | Keep client identity separate from case progress; manage multiple cases, family links, stages and activity history. |
 | Documents | Upload, preview, verify and version files; track completeness and expiration against case requirements. |
 | OCR review | Extract information from supported documents, inspect the result and confirm changes before using them in a case. |
-| Workday and deadlines | Follow tasks, fingerprint appointments, missing documents, expiring permits and reminders. |
+| Workday and deadlines | Switch between the office queue and My cases. See why an action is urgent, when it is due, who owns it and what closes it. |
 | Payments | Record charges and payments, see outstanding balances and follow up on overdue amounts. |
 | Client intake | Collect information through client forms and review it in the staff workspace. |
 | Communication | Queue email campaigns and reminders, record delivery status and limit duplicate notifications. |
 | Forms and export | Prepare MOS/PESEL data, print case summaries and export case files. The MOS browser extension is a filling-assistant prototype. |
+| Correspondence | Choose from 17 official e-Doręczenia addresses, including the Office for Foreigners at Taborowa 33. Prepare the filing package and record dispatch and receipt in the case. |
 | Staff access | Use roles, object permissions, email MFA, protected file delivery and staff activity logs. |
 | Operations | Use encrypted fields, persistent file storage, background jobs and encrypted database backups. |
 
@@ -50,7 +51,8 @@ every active stage.
 ### One view of today's work
 
 The workday view brings together missing documents, monthly evidence, overdue tasks,
-financial review and payment follow-up.
+financial review and payment follow-up. **My cases** includes cases you own and tasks
+assigned to you in other cases.
 
 ![English workday overview with synthetic cases](assets/en/workday.jpg)
 
@@ -91,6 +93,7 @@ flowchart TD
 
 | Recorded check | Result | Date |
 |---|---|---|
+| Document-to-receipt browser journey | Mobile passport upload, OCR, staff verification, e-Doręczenia package and a synthetic receipt with automatic follow-up closure | 2 Dec 2026 |
 | Full Linux/PostgreSQL run after audit fixes | 1,927 passed; 2 environment-dependent skips; 85.00% Python coverage | 8 Oct 2026 |
 | Desktop and mobile route review | 46 desktop + 12 mobile routes | 8–9 Oct 2026 |
 | Additional Linux/PostgreSQL regressions | 60 passed; 11 subtests | 14 Oct 2026 |
